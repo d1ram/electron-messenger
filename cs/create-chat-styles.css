@@ -1,0 +1,39 @@
+/*#FFFCF2 - LIGHT , #ccc5b9 - Middle, #403d39 - Dark, #252422 - Very dark, #eb5f28 - Active*/
+
+.container {
+    padding: 15px;
+}
+html, body {
+    height: 100%;
+    margin: 0;
+}
+
+.wrapper {
+    display: flex;
+    flex-direction: column;
+    height: 100%;
+    position: relative;
+    align-items: center;
+    justify-content: center;
+}
+
+#btn-close {
+    position: absolute;
+    top: 10px;
+    left: 10px;
+}
+
+.inputs {
+    display: flex;
+    flex-direction: column;
+    gap: 10px; /* расстояние между инпутами */
+    margin-top: 40px; /* чуть ниже Close */
+    margin-bottom: 40px;
+}
+
+#btn-confirm-creation {
+    position: absolute;
+    bottom: 20px;
+    left: 50%;
+    transform: translateX(-50%); /* по центру */
+}

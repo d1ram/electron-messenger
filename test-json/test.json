@@ -1,0 +1,65 @@
+[
+  {
+    "id": 901,
+    "name": "\uD83D\uDC7D",
+    "email": "oppq@yandex.ru",
+    "phone": "0490177869",
+    "work": true,
+    "messages": [
+      {
+        "text": "hey, just wondering if you got your photos printed?",
+        "type": "incoming",
+        "timestamp": 1767947236017
+      },
+      {
+        "text": "bogos binted?",
+        "type": "outgoing",
+        "timestamp": 1767947242359
+      },
+      {
+        "text": "what",
+        "type": "incoming",
+        "timestamp": 1767947236017
+      },
+      {
+        "text": "\uD83D\uDC7D",
+        "type": "outgoing",
+        "timestamp": 1767947236017
+      }
+    ]
+  },
+  {
+    "id": 902,
+    "name": "Bro2",
+    "email": "bro@mail.ru",
+    "phone": "910027768",
+    "work": false,
+    "messages": [
+      {
+        "text": "brooo",
+        "type": "outgoing",
+        "timestamp": 1767947236017
+      },
+      {
+        "text": "i was looking for my phone wth the flash of my phone",
+        "type": "outgoing",
+        "timestamp": 1767947242359
+      },
+      {
+        "text": "\uD83D\uDE2D",
+        "type": "outgoing",
+        "timestamp": 1767947236017
+      },
+      {
+        "text": "wtf",
+        "type": "incoming",
+        "timestamp": 1767947236017
+      },
+      {
+        "text": "where was it?",
+        "type": "incoming",
+        "timestamp": 1767947236017
+      }
+    ]
+  }
+]

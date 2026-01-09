@@ -1,0 +1,75 @@
+/*#FFFCF2 - LIGHT , #ccc5b9 - Middle, #403d39 - Dark, #252422 - Very dark, #eb5f28 - Active*/
+html, body {
+    height: 100%;
+    margin: 0;
+}
+.wrapper {
+    display: flex;
+    flex-direction: column;
+    height: 100%;
+    position: relative;
+    align-items: center;
+    justify-content: center;
+}
+
+#btn-close {
+    position: absolute;
+    top: 10px;
+    left: 10px;
+}
+
+.theme-switch {
+    display: flex;
+    justify-content: center;
+    margin-top: 20px;
+}
+
+.theme-switch input {
+    display: none;
+}
+
+.theme-switch label {
+    position: relative;
+    width: 70px;
+    height: 34px;
+    background: #ddd;
+    border-radius: 34px;
+    cursor: pointer;
+    transition: background 0.3s;
+}
+
+.theme-switch .slider {
+    position: absolute;
+    top: 4px;
+    left: 4px;
+    width: 26px;
+    height: 26px;
+    background: white;
+    border-radius: 50%;
+    transition: transform 0.3s;
+    z-index: 2;
+}
+
+.theme-switch .sun,
+.theme-switch .moon {
+    position: absolute;
+    top: 7px;
+    font-size: 16px;
+    z-index: 1;
+}
+
+.theme-switch .sun {
+    left: 8px;
+}
+
+.theme-switch .moon {
+    right: 8px;
+}
+
+.theme-switch input:checked + label {
+    background: #333;
+}
+
+.theme-switch input:checked + label .slider {
+    transform: translateX(36px);
+}

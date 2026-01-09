@@ -1,0 +1,55 @@
+[
+  {
+    "id": 276,
+    "name": "\uD83D\uDC71\u200D♂\uFE0F",
+    "email": "man@yahoo.zingy-zongi",
+    "phone": 10006002,
+    "work": true,
+    "messages": [
+      {
+        "text": "Zinky zoogle, zeekyboobie beeble meep forp Bogos Binted?",
+        "type": "incoming",
+        "timestamp": 1767947236017
+      },
+      {
+        "text": "photos printed?",
+        "type": "outgoing",
+        "timestamp": 1767947242359
+      },
+      {
+        "text": "Zap?",
+        "type": "incoming",
+        "timestamp": 1767947236017
+      },
+      {
+        "text": "\uD83D\uDC71\u200D♂\uFE0F",
+        "type": "outgoing",
+        "timestamp": 1767947236017
+      }
+    ]
+  },
+  {
+    "id": 699,
+    "name": "brotha",
+    "email": "super-man@man.super",
+    "phone": "970108283",
+    "work": false,
+    "messages": [
+      {
+        "text": "dude we are lucky that we are not born in spain",
+        "type": "incoming",
+        "timestamp": 1767947236017
+      },
+      {
+        "text": "why?",
+        "type": "outgoing",
+        "timestamp": 1767947242359
+      },
+      {
+        "text": "because we dont know any spanish bro",
+        "type": "incoming",
+        "timestamp": 1767947236017
+      }
+    ]
+  }
+]

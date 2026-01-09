@@ -1,0 +1,21 @@
+{
+  "name": "messenger-electron",
+  "version": "1.0.0",
+  "description": "My first app on electron and also messenger",
+  "main": "electron/main.js",
+  "scripts": {
+    "start": "electron .",
+    "test": "echo \"Error: no test specified\" && exit 1"
+  },
+  "author": "VanyaBRO",
+  "license": "ISC",
+  "devDependencies": {
+    "@electron-forge/cli": "^7.10.2",
+    "@types/node": "^25.0.3",
+    "electron": "^39.2.7",
+    "typescript": "^5.9.3"
+  },
+  "dependencies": {
+    "bootstrap": "^5.3.8"
+  }
+}

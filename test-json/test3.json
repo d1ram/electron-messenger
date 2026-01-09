@@ -1,0 +1,65 @@
+[
+  {
+    "id": 67,
+    "name": "necufif",
+    "email": "bro@mail.ru",
+    "phone": "910027768",
+    "work": false,
+    "messages": [
+      {
+        "text": "sing",
+        "type": "outgoing",
+        "timestamp": 1767947236017
+      },
+      {
+        "text": "a",
+        "type": "outgoing",
+        "timestamp": 1767947236017
+      },
+      {
+        "text": "B",
+        "type": "incoming",
+        "timestamp": 1767947236017
+      },
+      {
+        "text": "b",
+        "type": "outgoing",
+        "timestamp": 1767947236017
+      },
+      {
+        "text": "real",
+        "type": "incoming",
+        "timestamp": 1767947236017
+      }
+    ]
+  },
+  {
+    "id": 402,
+    "name": "son",
+    "email": "son@son.ru",
+    "phone": "248910023",
+    "work": false,
+    "messages": [
+      {
+        "text": "dads be like",
+        "type": "incoming",
+        "timestamp": 1767947236017
+      },
+      {
+        "text": "go help yo mother",
+        "type": "incoming",
+        "timestamp": 1767947236017
+      },
+      {
+        "text": "bro that's your girl, you do it",
+        "type": "incoming",
+        "timestamp": 1767947236017
+      },
+      {
+        "text": "okay?",
+        "type": "outgoing",
+        "timestamp": 1767947236017
+      }
+    ]
+  }
+]

@@ -1,0 +1,34 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <meta charset="UTF-8" />
+    <meta http-equiv="Content-Security-Policy"
+          content="default-src 'self'; script-src 'self'; style-src 'self' 'unsafe-inline'; img-src 'self' data:;">
+    <meta
+            http-equiv="X-Content-Security-Policy"
+            content="default-src 'self'; script-src 'self'"
+    />
+    <title>Create Chat</title>
+    <link rel="stylesheet" href="../node_modules/bootstrap/dist/css/bootstrap.min.css">
+    <link rel="stylesheet" href="../cs/create-chat-styles.css" />
+    <link id="theme-link" rel="stylesheet" href="../cs/light.css"/>
+</head>
+<body>
+<div class="wrapper">
+    <button id="btn-close" class="btn btn-danger">Close</button>
+
+    <div class="inputs">
+        <input type="text" placeholder="Name of the contact..." id="input-chat-name"/>
+        <input type="email" placeholder="Email of the contact..." id="input-chat-email"/>
+        <input type="text" placeholder="Phone number of the chat..." id="input-chat-phone"/>
+        <p> Work chat?
+            <input type="checkbox" id="input-chat-work"/>
+        </p>
+    </div>
+
+    <button id="btn-confirm-creation" class="btn btn-primary">Confirm</button>
+</div>
+</body>
+<script src="../renderers/create-chat-renderer.js"></script>
+<script src="../node_modules/bootstrap/dist/js/bootstrap.bundle.min.js"></script>
+</html>

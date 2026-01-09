@@ -1,0 +1,82 @@
+body {
+    background-color: #f4f6f8;
+    color: #212529;
+    font-family: "Helvetica Neue", Helvetica, Arial, sans-serif;
+}
+/* Buttons */
+button,
+.btn {
+    background-color: #0d6efd;
+    color: #ffffff;
+    border: none;
+    transition: background-color 0.2s ease, transform 0.1s ease;
+}
+
+button:hover,
+.btn:hover {
+    background-color: #0b5ed7;
+}
+
+button:active,
+.btn:active {
+    transform: scale(0.97);
+}
+
+/* Secondary / danger buttons */
+.btn-danger {
+    background-color: #dc3545;
+}
+
+.btn-danger:hover {
+    background-color: #bb2d3b;
+}
+
+/* Inputs */
+input {
+    background-color: #ffffff;
+    color: #212529;
+    border: 1px solid #ced4da;
+}
+
+input::placeholder {
+    color: #6c757d;
+}
+
+/*INDEX*/
+.top-bar {
+    background-color: #dddddd;
+    color : #403d39;
+}
+.chat-header {
+    background-color: #f4f6f8;
+    color: #403d39;
+}
+.left-panel {
+    background-color: #aaaaaa;
+    color : #403d39;
+}
+.chat-panel {
+    background-color: #ccc5b9;
+    color : #403d39;
+}
+.chat-input {
+    background-color: #dddddd;
+    color: #403d39;
+}
+#div-messages {
+    background-color: #dddddd;
+    color: #403d39;
+}
+#left-panel-chats li {
+    background-color: #aaaaaa;
+    color: #403d39;
+}
+#chat-placeholder {
+    background-color: #dddddd;
+    color: #403d39;
+}
+/*SETTINGS & CREATE*/
+.wrapper {
+    background-color: #aaaaaa;
+    color: #403d39;
+}

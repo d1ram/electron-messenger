@@ -1,0 +1,32 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta http-equiv="Content-Security-Policy"
+        content="default-src 'self'; script-src 'self'; style-src 'self' 'unsafe-inline'; img-src 'self' data:;">
+  <meta
+          http-equiv="X-Content-Security-Policy"
+          content="default-src 'self'; script-src 'self'"
+  />
+  <title>Settings</title>
+  <link rel="stylesheet" href="../node_modules/bootstrap/dist/css/bootstrap.min.css">
+  <link rel="stylesheet" href="../cs/settings-styles.css" />
+  <link id="theme-link" rel="stylesheet" href="../cs/light.css"/>
+</head>
+<body>
+<div class="wrapper">
+  <button id="btn-close" class="btn btn-danger">Close</button>
+
+  <div class="theme-switch">
+    <input type="checkbox" id="theme-toggle">
+    <label for="theme-toggle">
+      <span class="icon sun">☀️</span>
+      <span class="icon moon">🌙</span>
+      <span class="slider"></span>
+    </label>
+  </div>
+</div>
+</body>
+<script src="../renderers/settings-renderer.js"></script>
+<script src="../node_modules/bootstrap/dist/js/bootstrap.bundle.min.js"></script>
+</html>

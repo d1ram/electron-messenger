@@ -1,0 +1,57 @@
+<!DOCTYPE html>
+<html>
+    <head>
+        <meta charset="UTF-8" />
+        <meta http-equiv="Content-Security-Policy"
+              content="default-src 'self'; script-src 'self'; style-src 'self' 'unsafe-inline'; img-src 'self' data:;">
+        <meta
+                http-equiv="X-Content-Security-Policy"
+                content="default-src 'self'; script-src 'self'"
+        />
+        <title>Electron-messenger</title>
+        <link rel="stylesheet" href="../node_modules/bootstrap/dist/css/bootstrap.min.css">
+        <link rel="stylesheet" href="../cs/index-styles.css" />
+        <link id="theme-link" rel="stylesheet" href="../cs/light.css"/>
+    </head>
+    <body class="app">
+        <header class="top-bar">
+            <button id="toggleLeft" class="btn btn-outline-secondary">☰</button>
+
+            <div class="top-spacer"></div>
+
+            <div class="settings-bar">
+                <button class="btn btn-outline-secondary" id="btn-open-settings">⚙</button>
+            </div>
+            <button class="account-name btn btn-outline-secondary" id="btn-load-json">Load JSON</button>
+        </header>
+        <main class="content">
+            <aside class="left-panel" id="left-panel">
+                <ul class="chat-list list-group" id="left-panel-chats"></ul>
+                <button class="new-chat btn btn-light" id="btn-new-chat">▷ New chat</button>
+            </aside>
+            <section class="chat-area" id="chat-area">
+                <div class="chat-header">
+                    <div class="chat-avatar"></div>
+                    <div class="chat-title" id="chat-title"></div>
+                    <div class="chat-email" id="chat-email"></div>
+                    <div class="chat-phone" id="chat-phone"></div>
+                    <div class="chat-work" id="chat-work"></div>
+                </div>
+                <div class="messages" id="div-messages">
+                    <div class="message incoming">Привет</div>
+                    <div class="message outgoing">Йо</div>
+                </div>
+                <div class="chat-input input-group">
+                    <button class="btn btn-outline-secondary" id="btn-get">☺</button>
+                    <input type="text" class="form-control" placeholder="message..." id="input-message">
+                    <button class="btn btn-primary" id="btn-send">➤</button>
+                </div>
+            </section>
+            <div class="chat-placeholder" id="chat-placeholder">
+                Start a new chat!
+            </div>
+        </main>
+    </body>
+    <script src="../node_modules/bootstrap/dist/js/bootstrap.bundle.min.js"></script>
+    <script src="../renderers/index-renderer.js"></script>
+</html>
