@@ -134,4 +134,6 @@ document.getElementById('btn-load-json').addEventListener('click', async() => {
 
     // Преобразуем JSON в Chat объекты и обновляем главное окно
     window.chatAPI.setChats(chats);
+
+    toggleChatPlaceHolder();
 })

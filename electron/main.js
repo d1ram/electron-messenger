@@ -6,6 +6,10 @@ const { dialog } = require('electron');
 const fs = require('fs');
 const {chatsToJSON} = require('../models/converter-to-json')
 
+const userDataPath = app.getPath('userData');
+const chatsFile = path.join(userDataPath, 'chats.json');
+
+const themeFile = path.join(userDataPath, 'theme.json');
 
 let mainWindow
 let openedChatId = null;
@@ -17,25 +21,36 @@ let chats = [
 ]
 
 app.whenReady().then(() => {
+    currentTheme = loadTheme();
+
     mainWindow = new BrowserWindow({
         width: 800,
         height: 600,
+        minWidth: 600,
+        minHeight: 400,
         webPreferences: {
             preload: path.join(__dirname, 'preload.js'),
             contextIsolation: true,
-            nodeIntegration: false
+            nodeIntegration: false,
+            additionalArguments: [`--theme=${currentTheme}`]
         }
     })
     mainWindow.loadFile(path.join(__dirname, "../html/index.html"));
 
-    loadChats("./chat-history/chats.json");
+    initialLoad();
 })
+
+function initialLoad() {
+    loadChats(chatsFile);
+}
 
 ipcMain.on('open-create-chat-window', (event, args) => {
     const createChatWindow = new BrowserWindow({
-        width: 400,
         parent: mainWindow,
+        width: 400,
         height: 400,
+        minWidth: 300,
+        minHeight: 300,
         modal: true,
         webPreferences: {
             preload: path.join(__dirname, 'preload.js'),
@@ -48,9 +63,11 @@ ipcMain.on('open-create-chat-window', (event, args) => {
 })
 ipcMain.on('open-settings-window', (event, args) => {
     const settingsWindow = new BrowserWindow({
-        width: 400,
         parent: mainWindow,
+        width: 400,
         height: 400,
+        minWidth: 200,
+        minHeight: 200,
         modal: true,
         webPreferences: {
             preload: path.join(__dirname, 'preload.js'),
@@ -115,6 +132,7 @@ ipcMain.on('chat-create', (event, {name, email, phone, work}) => {
 ipcMain.on('change-theme', (event, theme) => {
     currentTheme = theme;
     sendTheme();
+    saveTheme();
 })
 
 function sendTheme(){
@@ -125,7 +143,16 @@ function sendTheme(){
 
 function saveChats(){
     const jsonString = chatsToJSON(chats);
-    fs.writeFileSync("chat-history/chats.json", jsonString);
+    fs.writeFileSync(chatsFile, jsonString);
+}
+function saveTheme(){
+    fs.writeFileSync(themeFile, JSON.stringify({ theme: currentTheme }), 'utf8');
+}
+function loadTheme(){
+    if(!fs.existsSync(themeFile)) return 'light';
+    const data = fs.readFileSync(themeFile, 'utf8');
+    const obj = JSON.parse(data);
+    return obj.theme || 'light';
 }
 function loadChats(filePath){
     const file = filePath;
